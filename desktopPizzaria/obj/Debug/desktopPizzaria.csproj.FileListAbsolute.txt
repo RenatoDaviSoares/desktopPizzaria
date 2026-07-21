@@ -1,0 +1,10 @@
+C:\Users\Micro\source\repos\desktopPizzaria\desktopPizzaria\bin\Debug\desktopPizzaria.exe.config
+C:\Users\Micro\source\repos\desktopPizzaria\desktopPizzaria\bin\Debug\desktopPizzaria.exe
+C:\Users\Micro\source\repos\desktopPizzaria\desktopPizzaria\bin\Debug\desktopPizzaria.pdb
+C:\Users\Micro\source\repos\desktopPizzaria\desktopPizzaria\obj\Debug\desktopPizzaria.csproj.AssemblyReference.cache
+C:\Users\Micro\source\repos\desktopPizzaria\desktopPizzaria\obj\Debug\desktopPizzaria.Dashboard.resources
+C:\Users\Micro\source\repos\desktopPizzaria\desktopPizzaria\obj\Debug\desktopPizzaria.Properties.Resources.resources
+C:\Users\Micro\source\repos\desktopPizzaria\desktopPizzaria\obj\Debug\desktopPizzaria.csproj.GenerateResource.cache
+C:\Users\Micro\source\repos\desktopPizzaria\desktopPizzaria\obj\Debug\desktopPizzaria.csproj.CoreCompileInputs.cache
+C:\Users\Micro\source\repos\desktopPizzaria\desktopPizzaria\obj\Debug\desktopPizzaria.exe
+C:\Users\Micro\source\repos\desktopPizzaria\desktopPizzaria\obj\Debug\desktopPizzaria.pdb
